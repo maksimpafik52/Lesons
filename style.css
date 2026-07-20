@@ -1,0 +1,42 @@
+.container {
+    width: 100px;
+    height: 120px;
+    position: relative;
+    background-color: red;
+    animation-name: box;
+    animation-duration: 4s;
+    animation-delay: 3s;
+    animation-timing-function: inherit;
+}
+
+@keyframes box {
+    0% {
+        background-color: red;
+        left: 0;
+        top: 0;
+    }
+
+    25% {
+        background-color: orange;
+        left: 0;
+        top: 200px;
+    }
+
+    50% {
+        background-color: yellow;
+        left: 200px;
+        top: 200px;
+    }
+
+    75% {
+        background-color: green;
+        left: 200px;
+        top: 0;
+    }
+
+    100% {
+        background-color: blue;
+        left: 0;
+        top: 0;
+    }
+}
